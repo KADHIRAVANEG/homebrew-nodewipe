@@ -1,26 +1,26 @@
 class Nodewipe < Formula
   desc "Find and reclaim disk space from stray dev artifacts across 39+ ecosystems"
   homepage "https://github.com/KADHIRAVANEG/nodewipe"
-  version "1.0.2"
+  version "1.0.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v#{version}/nodewipe-macos-aarch64"
-      sha256 "0efb032203926cac1016dce0571bc2a064161f1b104eb585140b3c153a8f5e26"
+      sha256 "3d822a9d552d2c358bb06084f7a9a1db9a721e67671597372f66a607e2390469"
     else
       url "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v#{version}/nodewipe-macos-x86_64"
-      sha256 "ad59a861790df1d167da099c91bb6a02e1ef7511e729445a96cd046a7a0f31ff"
+      sha256 "531cc49274166dd5dd5414b7045609da72adbf36cbde3c5eee350d44bb14e263"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v#{version}/nodewipe-linux-aarch64"
-      sha256 "491e2bbdd3a76343949b9a1ec53556e2963b0a7d4f85cf4b2c88c88c3a27773f"
+      sha256 "d1634edea6393797d568345f08b189f5c493c7f22def7db6940b9d0cf949e7d0"
     else
       url "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v#{version}/nodewipe-linux-x86_64"
-      sha256 "cf6bdbeef6dda26c2ab880b656199c46eb1f72c4f69d44feae4ce62776d357f4"
+      sha256 "da5d85522340388ff6c26070a4201b2da6646a693144d56a46181d9b1ef3f7fd"
     end
   end
 
